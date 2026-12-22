@@ -1,0 +1,17 @@
+:root{color-scheme:light;--ink:#132f36;--sea:#05655c;--line:#c8dbd6}
+*{box-sizing:border-box}
+body{margin:0;background:#f7faf7;color:var(--ink);font:17px/1.8 system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{width:min(720px,89%);margin:auto;padding:5vh 0}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:1em;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding-bottom:18px}
+a{color:var(--sea);text-underline-offset:4px}
+header a:first-child{font-weight:800;text-decoration:none;letter-spacing:.08em;color:var(--ink);display:flex;gap:12px;align-items:center}
+header a:first-child:before{content:"";width:22px;height:24px;border-radius:3px 3px 14px 14px;background:radial-gradient(circle at 28% 42%,#fff 2px,transparent 3px),radial-gradient(circle at 72% 42%,#fff 2px,transparent 3px),var(--sea);clip-path:polygon(0 0,50% 19%,100% 0,100% 100%,0 100%)}
+h1,h2{letter-spacing:-.045em;line-height:1.35}
+h1{font-size:clamp(2rem,6vw,3.1rem);margin:1.1em 0 .5em}
+h2{font-size:1.23rem;margin:1.8em 0 .4em}
+p{margin:.45em 0 1em}
+section{border:1px solid var(--line);border-radius:18px;background:white;padding:1.25em;margin:1em 0}
+section h2,section p{margin:0}section h2{color:var(--sea);margin-bottom:.5em}
+footer{margin-top:3em;padding-top:1em;border-top:1px solid var(--line);font-size:.88rem}
+small{color:#42615d}
